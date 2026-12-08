@@ -1,0 +1,48 @@
+{
+  "name": "hotel-lost-and-found-agent",
+  "version": "0.1.0",
+  "description": "A multitenant lost-and-found agent for hotels, powered by Openloops",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pranavmodi/hotel-lost-and-found-agent.git"
+  },
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "hotel-lost-and-found": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && npm run eval",
+    "eval": "node --test evals/retrieval.test.mjs",
+    "eval:live": "node --test evals/live.test.mjs",
+    "demo": "node dist/cli.js",
+    "prepack": "npm run build",
+    "test:integration": "node --test evals/workflow.test.mjs"
+  },
+  "dependencies": {
+    "openloops": "0.27.0",
+    "nanosaas": "0.15.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^6.0.3"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
