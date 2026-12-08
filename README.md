@@ -50,7 +50,7 @@ The demo uses a bounded lexical retriever and normalized phrase matching over sy
 | --- | --- |
 | `npm test` | Compiles TypeScript and runs the offline RAG evals for ranking, abstention, identifying-detail redaction, and exclusions. The synthetic dataset reports Recall@2 and mean reciprocal rank. |
 | `npm run test:integration` | Uses local MongoDB to verify guest and staff permissions, reused item IDs across hotels, fabricated evidence, claim replay, and competing handovers. |
-| `npm run eval:live` | Uses MongoDB and a model API to check the actual Openloops follow-up, resumed conversation, claim grounding, tenant isolation, and confirmation before writing. |
+| `npm run eval:live` | Uses MongoDB and a model API to check the actual Openloops follow-up, resumed conversation, grounded no-match response, tenant isolation, and both declining and approving a handover. |
 
 For the live eval, set the same model configuration as the CLI. The MongoDB tests create and drop fresh databases with unique names on the configured server. GitHub Actions runs the offline and integration suites before publishing to npm with provenance.
 

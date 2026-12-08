@@ -18,7 +18,7 @@
     }
   },
   "bin": {
-    "hotel-lost-and-found": "./dist/cli.js"
+    "hotel-lost-and-found": "dist/cli.js"
   },
   "files": [
     "dist",
