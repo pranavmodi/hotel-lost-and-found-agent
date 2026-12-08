@@ -2,7 +2,7 @@ import assert from "node:assert/strict"
 import { test } from "node:test"
 import { AgentStatus } from "openloops/core"
 import { runLostAndFoundTurn } from "../dist/index.js"
-import { database, guest, staff } from "./database.mjs"
+import { database, guest, staff } from "../tests/database.mjs"
 
 test("Openloops grounds the answer, resumes the guest chat, and gates the staff write", { timeout: 180_000 }, async (t) => {
   const { db, store } = await database(t, { openloops: true })

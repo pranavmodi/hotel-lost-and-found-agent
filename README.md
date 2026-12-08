@@ -54,4 +54,4 @@ The demo uses a bounded lexical retriever and normalized phrase matching over sy
 
 For the live eval, set the same model configuration as the CLI. The MongoDB tests create and drop fresh databases with unique names on the configured server. GitHub Actions runs the offline and integration suites before publishing to npm with provenance.
 
-The public interfaces are exported from the package root. The [Openloops integration guide](https://github.com/jbarcosdev/openloops/blob/main/docs/integration-guide.md) describes setup for the underlying runtime.
+The public interfaces are exported from the package root. With the demo inventory seeded and a Gemini key configured, run `node examples/guest-turn.mjs` for an example that calls the library directly. The [Openloops integration guide](https://github.com/jbarcosdev/openloops/blob/main/docs/integration-guide.md) describes setup for the underlying runtime.

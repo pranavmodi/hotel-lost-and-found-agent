@@ -32,7 +32,7 @@
     "eval:live": "node --test evals/live.test.mjs",
     "demo": "node dist/cli.js",
     "prepack": "npm run build",
-    "test:integration": "node --test evals/workflow.test.mjs"
+    "test:integration": "node --test tests/workflow.test.mjs"
   },
   "dependencies": {
     "openloops": "0.27.0",
